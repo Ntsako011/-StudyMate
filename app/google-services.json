@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "581130975535",
+    "firebase_url": "https://studymate-c360b-default-rtdb.firebaseio.com",
+    "project_id": "studymate-c360b",
+    "storage_bucket": "studymate-c360b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:581130975535:android:ab7bed39d3ac0470ed49da",
+        "android_client_info": {
+          "package_name": "com.example.studymate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZERHUtSi-dRP9JK_4_0XeszbHF5JEhn4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
